@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.CsN_8e7u.mjs";function t(e,t){return{description:`Estudi de Barcelona especialitzat en renaturalitzar escoles: patis verds, refugis climàtics, aules i espais de joc. Projecte i obra amb la comunitat educativa.`,favicon:`/_fr/assets/BNlY5koEVM4Q8dhLncnMOzQU9lY.png`,robots:`max-image-preview:large`,socialImage:`/_fr/assets/5Oa4IXLtEeejy9S5vs9FZtJErk.jpg`,title:`Broum Room · Arquitectura escolar i patis naturals`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=siteMetadata.BZDZ_ArQ.mjs.map
